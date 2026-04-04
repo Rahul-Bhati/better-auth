@@ -690,7 +690,7 @@
     "@simplewebauthn/browser": "^13.1.2",
     "@simplewebauthn/server": "^13.1.2",
     "better-call": "catalog:",
-    "defu": "^6.1.4",
+    "defu": "^6.1.5",
     "jose": "^5.10.0",
     "kysely": "^0.28.5",
     "nanostores": "^0.11.4"

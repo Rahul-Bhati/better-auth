@@ -721,7 +721,7 @@
     "concurrently": "^9.2.0",
     "drizzle-orm": "^0.38.2",
     "happy-dom": "^15.11.7",
-    "hono": "^4.9.0",
+    "hono": "^4.12.14",
     "listhen": "^1.9.0",
     "mongodb": "^6.18.0",
     "mysql2": "^3.14.3",
